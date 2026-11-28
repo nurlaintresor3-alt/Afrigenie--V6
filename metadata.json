@@ -1,0 +1,6 @@
+{
+  "name": "AFRIGENIE - Jeu Éducatif Officiel avec Tonton Génie",
+  "description": "Jeu éducatif officiel AFRIGENIE (S1 Découverte, S2 Calculo, S3 Conjugueur, S4 Alfavaleur, S5 Legendo) arbitré par Tonton Génie selon les règles officielles V6.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

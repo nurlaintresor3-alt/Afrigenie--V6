@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AFRIGENIE - Jeu Éducatif Officiel | Tonton Génie Arbitre</title>
+    <meta name="description" content="AFRIGENIE jeu éducatif officiel arbitré par Tonton Génie. 5 séries de S1 à S5 : Découverte, Calculo, Conjugueur, Alfavaleur, Legendo." />
+    <meta property="og:title" content="AFRIGENIE - Jeu Éducatif Officiel | Tonton Génie" />
+    <meta property="og:description" content="AFRIGENIE jeu éducatif officiel arbitré par Tonton Génie. 5 séries de S1 à S5 : Découverte, Calculo, Conjugueur, Alfavaleur, Legendo." />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <script>
+      // Filter out harmless Vite HMR WebSocket disconnect errors in AI Studio iframe environment
+      window.addEventListener('error', function(event) {
+        if (event.message && (event.message.includes('WebSocket') || event.message.includes('@vite/client') || event.message.includes('createWebSocketModuleRunnerTransport'))) {
+          event.stopImmediatePropagation();
+        }
+      });
+      window.addEventListener('unhandledrejection', function(event) {
+        var reason = String(event.reason || '');
+        if (reason.includes('WebSocket') || reason.includes('@vite/client') || reason.includes('createWebSocketModuleRunnerTransport')) {
+          event.stopImmediatePropagation();
+          event.preventDefault();
+        }
+      });
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
+
